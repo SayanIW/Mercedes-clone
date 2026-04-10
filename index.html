@@ -1,0 +1,1156 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mercedes-Benz of West Chester | New & Used Mercedes-Benz Dealer</title>
+    <meta name="description"
+        content="Visit Mercedes-Benz of West Chester for the latest new and pre-owned Mercedes-Benz models. Expert service, financing, and more in West Chester, PA.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-black: #000000;
+            --primary-white: #ffffff;
+            --mb-blue: #176db7;
+            --light-gray: #f5f5f5;
+            --border-color: #e5e5e5;
+            --text-gray: #333333;
+            --header-height: 120px;
+            --transition: all 0.3s ease;
+        }
+
+        /* --- Site Notice --- */
+        .site-notice {
+            background-color: var(--mb-blue);
+            color: white;
+            text-align: center;
+            padding: 12px 0;
+            font-size: 16px;
+            font-weight: 500;
+            position: relative;
+            z-index: 2000;
+        }
+
+        .site-notice a {
+            color: white;
+            text-decoration: underline;
+        }
+
+        .close-notice {
+            position: absolute;
+            right: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+            cursor: pointer;
+            font-size: 18px;
+            opacity: 0.8;
+        }
+
+        /* --- Hero Slider Enhancements --- */
+        .sprinter-content {
+            background: rgba(255, 255, 255, 0.9) !important;
+            color: black !important;
+            border-left: none !important;
+            border-right: 5px solid black;
+            padding: 40px !important;
+            max-width: 500px !important;
+            margin-left: auto;
+            margin-right: 10%;
+            text-align: left;
+        }
+
+        .promo-details {
+            margin: 20px 0;
+        }
+
+        .big-percent {
+            font-size: 72px;
+            font-weight: 900;
+            line-height: 1;
+            margin: 10px 0;
+        }
+
+        .plus-offer {
+            font-weight: 700;
+            color: var(--mb-blue);
+            text-transform: uppercase;
+            font-size: 18px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            color: var(--primary-black);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+            transition: var(--transition);
+        }
+
+        ul {
+            list-style: none;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* --- Utility Bar --- */
+        .utility-bar {
+            background-color: #1a1a1a;
+            color: var(--primary-white);
+            font-size: 13px;
+            padding: 8px 0;
+        }
+
+        .utility-bar .container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .utility-links {
+            display: flex;
+            gap: 20px;
+        }
+
+        .utility-links span {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .utility-links i {
+            color: #ccc;
+        }
+
+        /* --- Primary Header --- */
+        header {
+            background-color: rgba(255, 255, 255, 0.9);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--border-color);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            transition: var(--transition);
+        }
+
+        header.scrolled {
+            background-color: rgba(255, 255, 255, 0.95);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+        }
+
+        .header-main {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 80px;
+        }
+
+        .logo img {
+            height: 50px;
+            width: auto;
+        }
+
+        .main-nav ul {
+            display: flex;
+            gap: 25px;
+        }
+
+        .main-nav a {
+            font-weight: 500;
+            text-transform: uppercase;
+            font-size: 14px;
+            letter-spacing: 0.5px;
+        }
+
+        .main-nav a:hover {
+            color: var(--mb-blue);
+        }
+
+        .header-actions {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+        }
+
+        .search-btn {
+            background: none;
+            border: none;
+            cursor: pointer;
+            font-size: 18px;
+        }
+
+        /* --- Secondary Banner --- */
+        .secondary-banner {
+            background-color: var(--mb-blue);
+            color: var(--primary-white);
+            text-align: center;
+            padding: 10px 0;
+            font-weight: 500;
+            font-size: 14px;
+        }
+
+        /* --- Hero Slider --- */
+        .hero-slider {
+            position: relative;
+            height: 600px;
+            overflow: hidden;
+        }
+
+        .slide {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            opacity: 0;
+            transition: opacity 1s ease-in-out;
+            display: flex;
+            align-items: center;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .slide.active {
+            opacity: 1;
+        }
+
+        .slide-content {
+            background: rgba(0, 0, 0, 0.2);
+            padding: 50px;
+            color: white;
+            max-width: 650px;
+            margin-left: 10%;
+            backdrop-filter: blur(8px);
+            border-left: 4px solid var(--mb-blue);
+            animation: fadeInRight 1s ease;
+        }
+
+        @keyframes fadeInRight {
+            from {
+                opacity: 0;
+                transform: translateX(30px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        .slide-content h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 56px;
+            margin-bottom: 20px;
+            font-weight: 700;
+            line-height: 1.1;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 15px 35px;
+            background: linear-gradient(135deg, var(--mb-blue) 0%, #0d4a7a 100%);
+            color: white;
+            font-weight: 700;
+            text-transform: uppercase;
+            border: none;
+            cursor: pointer;
+            letter-spacing: 1px;
+            font-size: 14px;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            box-shadow: 0 4px 15px rgba(23, 109, 183, 0.3);
+        }
+
+        .btn:hover {
+            transform: translateY(-5px) scale(1.02);
+            box-shadow: 0 8px 25px rgba(23, 109, 183, 0.5);
+            background: linear-gradient(135deg, #1d80d6 0%, #176db7 100%);
+        }
+
+        /* --- Section Titles --- */
+        .section-header {
+            text-align: center;
+            margin: 60px 0 40px;
+        }
+
+        .section-header h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 36px;
+            position: relative;
+            display: inline-block;
+            padding-bottom: 15px;
+        }
+
+        .section-header h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background-color: var(--mb-blue);
+        }
+
+        /* --- Inventory Filter --- */
+        .inventory-filter {
+            background-color: var(--light-gray);
+            padding: 30px 0;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .filter-wrapper {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+
+        .filter-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+            background: none;
+            border: none;
+            cursor: pointer;
+            color: var(--text-gray);
+            transition: var(--transition);
+        }
+
+        .filter-item i {
+            font-size: 24px;
+        }
+
+        .filter-item span {
+            font-size: 14px;
+            font-weight: 500;
+            text-transform: uppercase;
+        }
+
+        .filter-item:hover,
+        .filter-item.active {
+            color: var(--mb-blue);
+        }
+
+        /* --- Inventory Grid --- */
+        .inventory-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-bottom: 60px;
+        }
+
+        .vehicle-card {
+            background: white;
+            border: 1px solid var(--border-color);
+            transition: var(--transition);
+            overflow: hidden;
+        }
+
+        .vehicle-card:hover {
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+            transform: translateY(-5px);
+        }
+
+        .vehicle-image {
+            height: 250px;
+            overflow: hidden;
+        }
+
+        .vehicle-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition);
+        }
+
+        .vehicle-card:hover .vehicle-image img {
+            transform: scale(1.05);
+        }
+
+        .vehicle-info {
+            padding: 25px;
+        }
+
+        .vehicle-info h3 {
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+
+        .msrp {
+            color: var(--text-gray);
+            font-size: 14px;
+            margin-bottom: 20px;
+        }
+
+        .card-actions {
+            display: flex;
+            gap: 15px;
+        }
+
+        .btn-outline {
+            display: inline-block;
+            padding: 10px 20px;
+            border: 2px solid var(--mb-blue);
+            color: var(--mb-blue);
+            font-weight: 700;
+            text-transform: uppercase;
+            font-size: 12px;
+            transition: var(--transition);
+        }
+
+        .btn-outline:hover {
+            background-color: var(--mb-blue);
+            color: white;
+        }
+
+        /* --- Promo Blocks --- */
+        .promo-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-bottom: 80px;
+        }
+
+        .promo-item {
+            height: 400px;
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+            padding: 40px;
+        }
+
+        .promo-content h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 36px;
+            margin-bottom: 15px;
+        }
+
+        .promo-content p {
+            font-size: 18px;
+            margin-bottom: 25px;
+        }
+
+        /* --- Footer --- */
+        footer {
+            background-color: #1a1a1a;
+            color: white;
+            padding: 80px 0 40px;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr 1fr;
+            gap: 50px;
+            margin-bottom: 60px;
+        }
+
+        .footer-col h4 {
+            font-size: 18px;
+            text-transform: uppercase;
+            margin-bottom: 25px;
+            letter-spacing: 1px;
+        }
+
+        .footer-col ul li {
+            margin-bottom: 12px;
+        }
+
+        .footer-col ul li a {
+            font-size: 14px;
+            opacity: 0.7;
+        }
+
+        .footer-col ul li a:hover {
+            opacity: 1;
+            color: var(--mb-blue);
+        }
+
+        .footer-bottom {
+            padding-top: 40px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .footer-bottom p {
+            font-size: 13px;
+            opacity: 0.5;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 20px;
+        }
+
+        .social-links a {
+            font-size: 18px;
+            opacity: 0.7;
+        }
+
+        .social-links a:hover {
+            opacity: 1;
+            color: var(--mb-blue);
+        }
+
+        /* --- Mobile Toggle --- */
+        .mobile-toggle {
+            display: none;
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 60px;
+            height: 60px;
+            background-color: var(--mb-blue);
+            color: white;
+            border: none;
+            border-radius: 50%;
+            font-size: 24px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+            z-index: 2000;
+            cursor: pointer;
+        }
+
+        /* --- Ratings Banner --- */
+        .ratings-banner {
+            background-color: #000;
+            color: #fff;
+            padding: 30px 0;
+            border-bottom: 2px solid #333;
+        }
+
+        .ratings-header {
+            text-align: center;
+            font-size: 14px;
+            font-weight: 700;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+            letter-spacing: 1px;
+        }
+
+        .ratings-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr 2fr;
+            align-items: center;
+            gap: 40px;
+        }
+
+        .rating-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            border-right: 1px solid #333;
+            padding-right: 20px;
+        }
+
+        .rating-item:last-of-type {
+            border-right: none;
+        }
+
+        .rating-item img {
+            width: 40px;
+            margin-bottom: 10px;
+        }
+
+        .stars {
+            color: #ffcc00;
+            font-size: 20px;
+            margin-bottom: 5px;
+        }
+
+        .ratings-text {
+            font-size: 13px;
+            line-height: 1.5;
+            opacity: 0.8;
+        }
+
+        .invert {
+            filter: invert(1);
+        }
+
+        /* --- Model Browser --- */
+        .model-tabs {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            border-bottom: 1px solid var(--border-color);
+            margin-bottom: 40px;
+            flex-wrap: wrap;
+        }
+
+        .tab-btn {
+            background: none;
+            border: none;
+            padding: 15px 10px;
+            font-weight: 500;
+            font-size: 14px;
+            color: var(--mb-blue);
+            cursor: pointer;
+            position: relative;
+        }
+
+        .tab-btn.active::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background-color: var(--mb-blue);
+        }
+
+        .model-carousel {
+            display: flex;
+            justify-content: center;
+            gap: 50px;
+            margin-bottom: 60px;
+        }
+
+        .model-item {
+            text-align: center;
+        }
+
+        .model-item img {
+            width: 300px;
+            margin-bottom: 15px;
+        }
+
+        .model-item span {
+            display: block;
+            font-weight: 700;
+            color: var(--mb-blue);
+        }
+
+        /* --- CPO Section --- */
+        .cpo-section {
+            background-color: var(--light-gray);
+            padding: 80px 0;
+        }
+
+        .cpo-flex {
+            display: flex;
+            align-items: center;
+            gap: 60px;
+        }
+
+        .cpo-content {
+            flex: 1;
+        }
+
+        .cpo-image {
+            flex: 1.5;
+        }
+
+        .cpo-image img {
+            width: 100%;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+        }
+
+        .cpo-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 42px;
+            line-height: 1.2;
+            margin-bottom: 30px;
+        }
+
+
+        /* --- Responsive Typography --- */
+        @media (max-width: 992px) {
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .header-main {
+                height: 60px;
+            }
+
+            .main-nav {
+                display: none;
+                position: fixed;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100vh;
+                background: white;
+                z-index: 1500;
+                padding-top: 100px;
+                text-align: center;
+            }
+
+            .main-nav.active {
+                display: block;
+            }
+
+            .main-nav ul {
+                flex-direction: column;
+                gap: 30px;
+            }
+
+            .main-nav a {
+                font-size: 20px;
+            }
+
+            .header-actions {
+                display: none;
+            }
+
+            .mobile-toggle {
+                display: block;
+            }
+
+            .hero-slider {
+                height: 400px;
+            }
+
+            .slide-content h2 {
+                font-size: 32px;
+            }
+
+            .promo-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 30px;
+            }
+
+            .footer-bottom {
+                flex-direction: column;
+                gap: 20px;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Site Notice -->
+    <div class="site-notice">
+        <div class="container">
+            2025 Mercedes-Benz Inventory Are Going Fast — <a href="#">Shop Remaining Inventory Now!</a>
+            <span class="close-notice"><i class="fas fa-times-circle"></i></span>
+        </div>
+    </div>
+
+    <!-- Utility Bar -->
+    <div class="utility-bar">
+        <div class="container">
+            <div class="utility-links">
+                <span><i class="far fa-clock"></i> Sales: 8:30am-6pm | Service: 7am-6pm</span>
+                <span><i class="fas fa-map-marker-alt"></i> 1260 Wilmington Pike • West Chester, PA 19382</span>
+            </div>
+            <div class="utility-links">
+                <span><i class="fas fa-phone"></i> Sales: (484) 313-1111 | Service: (484) 313-1111</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Header -->
+    <header class="main-header" style="height: auto;">
+        <div class="container header-content"
+            style="display: flex; align-items: center; justify-content: space-between; padding: 15px 20px;">
+            <div class="logo-area" style="display: flex; align-items: center; gap: 20px;">
+                <div class="logo--wrapper">
+                    <img src="https://dealerinspire-shared-assets.s3.amazonaws.com/public/logos/mercedes-benz/mercedes-benz-light-no-space-desktop-logo.png"
+                        alt="Mercedes-Benz" width="50" height="50">
+                </div>
+                <div class="dealer-logo">
+                    <img src="https://www.mbofwestchester.com/wp-content/themes/DealerInspireDealerTheme/images/logo-header.png"
+                        alt="Mercedes-Benz of West Chester" height="40">
+                </div>
+            </div>
+
+            <nav class="main-nav">
+                <ul style="display: flex; gap: 20px; font-weight: 600; text-transform: uppercase; font-size: 13px;">
+                    <li><a href="#">New</a></li>
+                    <li><a href="#">Sprinter Vans</a></li>
+                    <li><a href="#">Pre-Owned</a></li>
+                    <li><a href="#">Sell/Trade</a></li>
+                    <li><a href="#">Special Offers</a></li>
+                    <li><a href="#">Finance</a></li>
+                    <li><a href="#">Service & Parts</a></li>
+                    <li><a href="#">About</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions" style="display: flex; align-items: center; gap: 15px;">
+                <div class="search-bar"
+                    style="display: flex; border: 1px solid #ddd; border-radius: 4px; overflow: hidden;">
+                    <input type="text" placeholder="i.e. White CLA"
+                        style="padding: 8px 12px; border: none; font-size: 13px; width: 150px;">
+                    <button style="background: none; border: none; padding: 8px 10px; cursor: pointer; color: #666;"><i
+                            class="fas fa-search"></i></button>
+                </div>
+            </div>
+
+            <div class="mobile-toggle" id="mobile-toggle" style="display: none;">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Ratings Banner -->
+    <section class="ratings-banner">
+        <div class="container">
+            <div class="ratings-header">Proud to serve our customers</div>
+            <div class="ratings-grid">
+                <div class="rating-item">
+                    <img src="https://img.icons8.com/ios/50/ffffff/car--v1.png" alt="Sales Icon" class="invert">
+                    <div class="stars">★★★★★</div>
+                    <p>Sales Rating: 4.8 out of 5 stars</p>
+                </div>
+                <div class="rating-item">
+                    <img src="https://img.icons8.com/ios/50/ffffff/wrench.png" alt="Service Icon" class="invert">
+                    <div class="stars">★★★★★</div>
+                    <p>Service Rating: 4.9 out of 5 stars</p>
+                </div>
+                <div class="rating-text">
+                    <p>We strive for excellence! Our ratings are generated through Mercedes-Benz of West Chester
+                        verified customer surveys.</p>
+                    <p>Feel free to contact us and let us know how we can give you the best level of customer care
+                        possible.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Model Browser (Enhanced) -->
+    <section class="model-browser">
+        <div class="container">
+            <div class="section-header">
+                <h2>Mercedes-Benz Models</h2>
+            </div>
+            <div class="model-tabs">
+                <button class="tab-btn active">SUVS & WAGONS</button>
+                <button class="tab-btn">SEDANS</button>
+                <button class="tab-btn">COUPES</button>
+                <button class="tab-btn">ELECTRIC</button>
+                <button class="tab-btn">CONVERTIBLES & ROADSTERS</button>
+            </div>
+            <div class="model-carousel">
+                <div class="model-item">
+                    <img src="https://images.unsplash.com/photo-1621235127027-310129a399f9?q=80&w=600&auto=format&fit=crop"
+                        alt="GLA">
+                    <span>GLA</span>
+                </div>
+                <div class="model-item">
+                    <img src="https://images.unsplash.com/photo-1617469165786-8007eda3caa7?q=80&w=600&auto=format&fit=crop"
+                        alt="GLC">
+                    <span>GLC</span>
+                </div>
+                <div class="model-item">
+                    <img src="https://images.unsplash.com/photo-1553440569-bcc63803a83d?q=80&w=600&auto=format&fit=crop"
+                        alt="GLE">
+                    <span>GLE</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hero Slider -->
+    <section class="hero-slider">
+        <div class="slide active"
+            style="background-image: url('https://di-uploads-pod7.dealerinspire.com/mercedesbenzofwestchesterparkave/uploads/2026/04/Mercedes-Benz_WestChester_Slide_Event_Desktop_1800x572_Lease_Combo_04-26.jpg');">
+            <div class="slide-content sprinter-content">
+                <p>New 2025 Mercedes-Benz</p>
+                <h2>Sprinter Cargo & Crew Vans</h2>
+                <div class="promo-details">
+                    <p>Rates as low as</p>
+                    <div class="big-percent">0% APP</div>
+                    <p>financing for up to 60 months</p>
+                    <p class="plus-offer">PLUS up to $2,500 Customer Cash</p>
+                </div>
+                <br>
+                <a href="#" class="btn">Shop Now</a>
+            </div>
+        </div>
+        <div class="slide"
+            style="background-image: url('https://images.unsplash.com/photo-1622199024102-76679541a78d?q=80&w=2070&auto=format&fit=crop');">
+            <div class="slide-content">
+                <h2>Go Electric with EQ</h2>
+                <p>The future is here. Explore our fully electric fleet today and join the movement.</p>
+                <br>
+                <a href="#" class="btn">Explore EQ</a>
+            </div>
+        </div>
+        <div class="slide"
+            style="background-image: url('https://images.unsplash.com/photo-1553440569-bcc63803a83d?q=80&w=2025&auto=format&fit=crop');">
+            <div class="slide-content">
+                <h2>Performance Redefined</h2>
+                <p>Mercedes-AMG: Driving performance for those who demand more.</p>
+                <br>
+                <a href="#" class="btn">View AMG Models</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Inventory Filter -->
+    <section class="inventory-filter">
+        <div class="container">
+            <div class="filter-wrapper">
+                <button class="filter-item active"><i class="fas fa-car"></i><span>SUVs</span></button>
+                <button class="filter-item"><i class="fas fa-car-side"></i><span>Sedans</span></button>
+                <button class="filter-item"><i class="fas fa-charging-station"></i><span>Electric</span></button>
+                <button class="filter-item"><i class="fas fa-shuttle-van"></i><span>Vans</span></button>
+                <button class="filter-item"><i class="fas fa-car-rear"></i><span>Coupes</span></button>
+                <button class="filter-item"><i class="fas fa-convertible"></i><span>Convertibles</span></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Inventory -->
+    <section class="featured-inventory">
+        <div class="container">
+            <div class="section-header">
+                <h2>Featured New Inventory</h2>
+                <p>Explore the latest arrivals and find your perfect match.</p>
+            </div>
+            <div class="inventory-grid">
+                <!-- Card 1 -->
+                <div class="vehicle-card">
+                    <div class="vehicle-image">
+                        <img src="https://images.unsplash.com/photo-1617469165786-8007eda3caa7?q=80&w=2070&auto=format&fit=crop"
+                            alt="GLA SUV">
+                    </div>
+                    <div class="vehicle-info">
+                        <h3>2024 Mercedes-Benz GLA 250</h3>
+                        <p class="msrp">MSRP: Starting at $41,850</p>
+                        <div class="card-actions">
+                            <a href="#" class="btn-outline">View Details</a>
+                            <a href="#" class="btn">Check Availability</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="vehicle-card">
+                    <div class="vehicle-image">
+                        <img src="https://images.unsplash.com/photo-1621235127027-310129a399f9?q=80&w=2070&auto=format&fit=crop"
+                            alt="GLC SUV">
+                    </div>
+                    <div class="vehicle-info">
+                        <h3>2024 Mercedes-Benz GLC 300</h3>
+                        <p class="msrp">MSRP: Starting at $47,450</p>
+                        <div class="card-actions">
+                            <a href="#" class="btn-outline">View Details</a>
+                            <a href="#" class="btn">Check Availability</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="vehicle-card">
+                    <div class="vehicle-image">
+                        <img src="https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?q=80&w=2070&auto=format&fit=crop"
+                            alt="EQS Sedan">
+                    </div>
+                    <div class="vehicle-info">
+                        <h3>2024 Mercedes-Benz EQS 450+</h3>
+                        <p class="msrp">MSRP: Starting at $104,400</p>
+                        <div class="card-actions">
+                            <a href="#" class="btn-outline">View Details</a>
+                            <a href="#" class="btn">Check Availability</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certified Pre-Owned Section -->
+    <section class="cpo-section">
+        <div class="container cpo-flex">
+            <div class="cpo-content">
+                <h2 class="cpo-title">Certified Pre-Owned<br>Mercedes-Benz Vehicles</h2>
+                <p>Beyond the assurance of a painstaking certification process and 24-hour Roadside Assistance, every
+                    Certified Pre-Owned Mercedes-Benz now comes with industry-leading coverage: an unlimited-mileage
+                    warranty for one year that can be extended for up to two additional years. So no matter what your
+                    odometer reads, your confidence will know no bounds.</p>
+                <br>
+                <a href="#" class="btn-outline">View Certified Vehicles</a>
+            </div>
+            <div class="cpo-image">
+                <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?q=80&w=2070&auto=format&fit=crop"
+                    alt="Certified Pre-Owned">
+            </div>
+        </div>
+    </section>
+
+    <div class="container">
+        <div class="promo-grid">
+            <div class="promo-item"
+                style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1542381041-0775d72efbd8?q=80&w=2070&auto=format&fit=crop');">
+                <div class="promo-content">
+                    <h3>Expert Service</h3>
+                    <p>Certified technicians using genuine Mercedes-Benz parts.</p>
+                    <a href="#" class="btn">Schedule Service</a>
+                </div>
+            </div>
+            <div class="promo-item"
+                style="background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1554224155-1696413565d3?q=80&w=2022&auto=format&fit=crop');">
+                <div class="promo-content">
+                    <h3>Finance Center</h3>
+                    <p>Our experts will find the best financing options for you.</p>
+                    <a href="#" class="btn">Get Approved</a>
+                </div>
+            </div>
+        </div>
+    </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="logo">
+                        <!-- Logo repeat -->
+                        <svg height="40" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="50" cy="50" r="48" stroke="white" stroke-width="2" />
+                            <path d="M50 5L55 45L95 50L55 55L50 95L45 55L5 50L45 45L50 5Z" fill="white" />
+                        </svg>
+                        <span style="font-weight: 700; font-size: 18px; margin-left: 10px; color: white;">Mercedes-Benz
+                            of West Chester</span>
+                    </div>
+                    <p style="margin-top: 20px; font-size: 14px; opacity: 0.7;">Your premier Mercedes-Benz dealership
+                        serving West Chester and the surrounding areas. Experience luxury redefined.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Inventory</h4>
+                    <ul>
+                        <li><a href="#">New Vehicles</a></li>
+                        <li><a href="#">Pre-Owned Vehicles</a></li>
+                        <li><a href="#">Certified Pre-Owned</a></li>
+                        <li><a href="#">Special Offers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Service & Parts</h4>
+                    <ul>
+                        <li><a href="#">Schedule Service</a></li>
+                        <li><a href="#">Service Specials</a></li>
+                        <li><a href="#">Parts Department</a></li>
+                        <li><a href="#">Tire Center</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>About Us</h4>
+                    <ul>
+                        <li><a href="#">Our Dealership</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Mercedes-Benz of West Chester. All Rights Reserved.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Menu Toggle Button -->
+    <button class="mobile-toggle" id="mobile-toggle">
+        <i class="fas fa-bars"></i>
+    </button>
+
+    <script>
+        // Sticky Header logic
+        const header = document.getElementById('main-header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Simple Slider logic
+        const slides = document.querySelectorAll('.slide');
+        let currentSlide = 0;
+
+        function nextSlide() {
+            slides[currentSlide].classList.remove('active');
+            currentSlide = (currentSlide + 1) % slides.length;
+            slides[currentSlide].classList.add('active');
+        }
+
+        setInterval(nextSlide, 5000);
+
+        // Inventory Filter Interactivity
+        const filterItems = document.querySelectorAll('.filter-item');
+        filterItems.forEach(item => {
+            item.addEventListener('click', () => {
+                filterItems.forEach(i => i.classList.remove('active'));
+                item.classList.add('active');
+            });
+        });
+
+        // Model Browser Tab logic
+        const tabBtns = document.querySelectorAll('.tab-btn');
+        tabBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                tabBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                // In a real app, this would filter models. 
+                // For the clone, we'll just toggle the active state.
+            });
+        });
+
+        // Mobile Menu Toggle logic
+        const mobileToggle = document.getElementById('mobile-toggle');
+        const mainNav = document.querySelector('.main-nav');
+        mobileToggle.addEventListener('click', () => {
+            mainNav.classList.toggle('active');
+            const icon = mobileToggle.querySelector('i');
+            if (mainNav.classList.contains('active')) {
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-times');
+            } else {
+                icon.classList.remove('fa-times');
+                icon.classList.add('fa-bars');
+            }
+        });
+    </script>
+    <script src="https://widgets.leadconnectorhq.com/loader.js"
+        data-resources-url="https://widgets.leadconnectorhq.com/chat-widget/loader.js"
+        data-widget-id="69d90ddc9f3b6f284d119d40"></script>
+</body>
+
+</html>
